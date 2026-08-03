@@ -1,0 +1,46 @@
+ #wrapper {
+     /* background: linear-gradient(to right, red, blue) */
+     background: linear-gradient(45deg, red, blue, yellow, green, orange);
+     /* height: 500px; */
+     text-align: center;
+ }
+
+ #wrapper1 {
+     background: radial-gradient(circle, red, blue, yellow, green, orange);
+     /* height: 500px; */
+     text-align: center;
+ }
+
+ #wrapper2 {
+     background: conic-gradient(red, blue, yellow, green, orange);
+     /* height: 500px; */
+     text-align: center;
+ }
+
+ #wrapper3 {
+     /* background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRanF6GQIUoXHkdMxSEjn1M0-apMwKj6vkYUvIU_LD41A&s");
+
+     height: 400px;
+     text-align: center;
+     color: rgb(252, 2, 2);
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size: cover;
+     border: 5px solid rgb(9, 9, 9); */
+
+
+     border-width: 5px;
+     border-style: solid;
+     border-color: rgb(1, 254, 94);
+
+     border-bottom : 5px solid blue;
+     border-left : 5px solid rgb(0, 255, 42);
+     border-right : 5px solid rgb(255, 85, 0);
+     border-top : 5px solid rgb(255, 0, 208);
+     border-radius: 15px;
+     padding: 40px;
+     padding-top: 20px;
+     padding-bottom: 20px;
+     text-align: center;
+     background-color: rgba(255, 191, 0, 0.758);
+ }

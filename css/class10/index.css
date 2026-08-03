@@ -1,0 +1,105 @@
+#aditya {
+    font-family: Lobster Two;
+}
+
+#lakshya {
+    font-size: 40px;
+}
+
+#vikash {
+    font-weight: 900;
+}
+
+#anu {
+    font-style: italic;
+    font-variant: small-caps;
+}
+
+#anjali {
+    line-height: 3;
+    letter-spacing: 20px;
+}
+
+em {
+    word-spacing: 10px;
+
+}
+
+#t1 {
+    text-align: end;
+}
+
+#t2 {
+    text-align: center;
+}
+
+#t3 {
+    border: 2px solid rgb(242, 4, 4);
+}
+
+#t4 {
+    text-decoration: underline dotted blue;
+}
+
+#t5 {
+    text-decoration: overline;
+}
+
+#t6 {
+    text-decoration: line-through;
+}
+
+#t7 {
+    text-decoration: underline wavy red;
+}
+
+#t8 {
+    text-transform: capitalize;
+}
+
+#t9 {
+    text-transform: uppercase;
+}
+
+#t10 {
+    text-transform: lowercase;
+}
+
+#t11 {
+    text-indent: 200px;
+}
+
+#t12 {
+    text-shadow: 2px 2px 2px red;
+}
+
+#c1 {
+    color: blueviolet;
+}
+
+#c2 {
+    color: #ff0000;
+    color: #000000;
+    color: #0000ff;
+    color: #ffffff;
+    color: #00ff00;
+}
+
+#c3 {
+    color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    color: rgb(255, 0, 0);
+    color: rgb(0, 255, 0);
+    color: rgba(255, 0, 166, 0.649);
+}
+
+#c4 {
+    color: hsl(360, 100%, 50%);
+    color: hsla(360, 100%, 50%, 0.649);
+}
+
+.lobster-two-regular {
+    font-family: "Lobster Two", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
