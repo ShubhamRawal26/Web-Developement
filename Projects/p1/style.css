@@ -1,0 +1,55 @@
+/* Card Container */
+.card {
+    background-color: rgb(4, 4, 4);
+    display: inline-block;
+    width: 380px;
+    height: 480px;
+    border-radius: 20px; /* Pixel based radius */
+    border: 5px solid blanchedalmond;
+    margin: 40px 20px; /* Centering with top/bottom & left/right margin */
+    padding: 20px; /* Inside space for content */
+    vertical-align: top;
+    box-sizing: border-box; /* Ensures width includes padding & border */
+    text-align: center; /* Centers h2, price, and button automatically */
+}
+
+/* Card Heading */
+.card h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    color: aliceblue;
+    margin-top: 10px;
+}
+
+/* Price Text */
+.card .price {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', Geneva, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: rgb(212, 254, 3);
+    margin-top: 15px;
+}
+
+/* Feature List */
+.card ul {
+    font-family: Cambria, Cochin, Georgia, Times, serif;
+    font-size: 18px;
+    color: aliceblue;  
+    text-align: left; /* Keep bullets aligned properly */
+    margin-top: 30px;
+    padding-left: 40px;
+}
+
+/* CTA Button */
+.card button {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', Geneva, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(14, 14, 14);
+    background-color: aliceblue;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-top: 40px;
+    cursor: pointer;
+}
